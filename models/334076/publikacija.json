@@ -1,0 +1,20 @@
+{
+  "id": "334076",
+  "approved_at": "2026-12-08T21:25:41",
+  "title": "Toothbrush & Small Utensil Holder",
+  "category": "Home / Bathroom",
+  "stl_file": "334076_Toothbrush___Small_Utensil_Holder.stl",
+  "dimensions_mm": "71.5 x 71.5 x 80.0 mm",
+  "triangles": 8064,
+  "description": "Stable upright holder for toothbrushes, small utensils, or household brushes.",
+  "print_settings": "0.2 mm layer height, 15-20% infill, 3 walls, PETG recommended.",
+  "tags": [
+    "holder",
+    "bathroom",
+    "home",
+    "cup",
+    "organizer",
+    "3dprint"
+  ],
+  "hashtags": "#holder #bathroom #home #cup #organizer #3dprint"
+}
