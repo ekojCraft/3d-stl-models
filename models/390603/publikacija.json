@@ -1,0 +1,20 @@
+{
+  "id": "390603",
+  "approved_at": "2026-12-08T22:11:34",
+  "title": "Garage Screwdriver & Bit Cup",
+  "category": "Garage / Workshop",
+  "stl_file": "390603_Garage_Screwdriver___Bit_Cup.stl",
+  "dimensions_mm": "71.5 x 71.5 x 80.0 mm",
+  "triangles": 8064,
+  "description": "Sturdy workshop cup with thick walls for screwdrivers, hex keys, markers, or small garage tools.",
+  "print_settings": "0.24 mm layer height, 20-25% infill, 4 walls, PETG or ASA recommended for garage.",
+  "tags": [
+    "garage",
+    "workshop",
+    "tools",
+    "holder",
+    "cup",
+    "3dprint"
+  ],
+  "hashtags": "#garage #workshop #tools #holder #cup #3dprint"
+}
