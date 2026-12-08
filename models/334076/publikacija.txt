@@ -1,0 +1,18 @@
+NOSAUKUMS: Toothbrush & Small Utensil Holder
+KATEGORIJA: Home / Bathroom
+STL FAILS: 334076_Toothbrush___Small_Utensil_Holder.stl
+IZMĒRI (X x Y x Z): 71.5 x 71.5 x 80.0 mm
+TRIJSTŪRI: 8064
+APSTIPRINĀTS: 2026-12-08T21:25:41
+
+APRAKSTS:
+Stable upright holder for toothbrushes, small utensils, or household brushes.
+
+DRUKAS IETEIKUMI:
+0.2 mm layer height, 15-20% infill, 3 walls, PETG recommended.
+
+TAGI:
+holder, bathroom, home, cup, organizer, 3dprint
+
+HASHTAGI:
+#holder #bathroom #home #cup #organizer #3dprint
