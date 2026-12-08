@@ -1,0 +1,18 @@
+NOSAUKUMS: Garage Screwdriver & Bit Cup
+KATEGORIJA: Garage / Workshop
+STL FAILS: 390603_Garage_Screwdriver___Bit_Cup.stl
+IZMĒRI (X x Y x Z): 71.5 x 71.5 x 80.0 mm
+TRIJSTŪRI: 8064
+APSTIPRINĀTS: 2026-12-08T22:11:34
+
+APRAKSTS:
+Sturdy workshop cup with thick walls for screwdrivers, hex keys, markers, or small garage tools.
+
+DRUKAS IETEIKUMI:
+0.24 mm layer height, 20-25% infill, 4 walls, PETG or ASA recommended for garage.
+
+TAGI:
+garage, workshop, tools, holder, cup, 3dprint
+
+HASHTAGI:
+#garage #workshop #tools #holder #cup #3dprint
